@@ -1,0 +1,5 @@
+.env
+.env.local
+.fai/
+.logs/
+.DS_Store
